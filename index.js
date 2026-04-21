@@ -9,7 +9,7 @@ app.get('/', (req, res) => res.send('Bot Boba Space Sedang Aktif! 🚀'));
 app.listen(PORT, () => console.log(`Server jalan di port ${PORT}`));
 
 // --- 2. MESIN UTAMA BOT ---
-const BOT_TOKEN = 'TOKEN_BOT_KAMU_DISINI'; // <-- Ganti token di sini!
+const BOT_TOKEN = '8655368415:AAH4sBYttlaS_5QR281hEpoDZQa1vM3AtB0'; // <-- Ganti token di sini!
 const bot = new Telegraf(BOT_TOKEN);
 
 // --- 3. DAFTAR 5 API TERBAIK (SISTEM FALLBACK) ---
